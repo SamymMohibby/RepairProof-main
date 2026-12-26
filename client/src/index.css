@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #172f36; background: #f2f5f4; font: 1rem/1.5 system-ui, sans-serif; }
+button, input { font: inherit; }
+:focus-visible { outline: 3px solid #1977a3; outline-offset: 3px; }
